@@ -1,0 +1,28 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+client/node_modules/
+
+# ── Environment variables (never commit secrets) ───────────────
+.env
+.env.local
+.env.*.local
+
+# ── Build output ───────────────────────────────────────────────
+client/dist/
+
+# ── Logs ───────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── OS / editor artifacts ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Data files (contain live org data — back up separately) ────
+# Comment these out if you want to version-control seed data
+data/images.json
+data/templates.json
+package-lock.json

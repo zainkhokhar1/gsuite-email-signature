@@ -1,0 +1,21 @@
+{
+  "name": "signature-proj",
+  "version": "1.0.0",
+  "description": "[1] Create Google Cloud Project\r         ↓\r [2] Enable Gmail API\r         ↓\r [3] Create Service Account\r         ↓\r [4] Enable Domain-Wide Delegation\r         ↓\r [5] Authorize it in Admin Console\r         ↓\r [6] Build Small Backend Script\r         ↓\r [7] Pass (email + HTML)\r         ↓\r [8] Signature Updated",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cloudinary": "^2.9.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "googleapis": "^171.4.0",
+    "multer": "^2.1.1"
+  }
+}
